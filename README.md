@@ -169,9 +169,9 @@ The following test cases cover the main CRUD operations and invalid requests. Ea
 
 ### Test 3 — Retrieve a profile by ID (GET)
 
-**Endpoint:** `/api/profiles/1`  
+**Endpoint:** `/api/profiles/2`  
 **Expected status:** 200 OK  
-**Expected result:** The profile with ID 1 is returned.
+**Expected result:** The profile with ID 2 is returned.
 
 ![GET retrieve profile by ID — 200 OK](screenshots/GET_byID_method.png)
 
