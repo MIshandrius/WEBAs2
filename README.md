@@ -203,7 +203,7 @@ For example, resend the complete JSON body with a different professional title o
 
 ### Test 7 — Validate an invalid ID (GET)
 
-**Endpoint:** `/api/profiles/abc`  
+**Endpoint:** `/api/profiles/miras`  
 **Expected status:** 400 Bad Request  
 **Expected result:** The request is rejected because the ID is not a positive integer.
 
@@ -211,7 +211,7 @@ For example, resend the complete JSON body with a different professional title o
 
 ### Test 8 — Retrieve a nonexistent profile (GET)
 
-**Endpoint:** `/api/profiles/999`  
+**Endpoint:** `/api/profiles/3`  
 **Expected status:** 404 Not Found  
 **Expected result:** The API returns a JSON error indicating that the profile was not found.
 
@@ -219,7 +219,7 @@ For example, resend the complete JSON body with a different professional title o
 
 ### Test 9 — Request an unknown route (GET)
 
-**Endpoint:** `/api/unknown`  
+**Endpoint:** `/api/names`  
 **Expected status:** 404 Not Found  
 **Expected result:** The centralized error handler returns a route-not-found error.
 
