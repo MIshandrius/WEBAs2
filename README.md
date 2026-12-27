@@ -36,6 +36,8 @@ The Express server listens on port 3000. JSON request bodies are parsed using th
 
 Server URL: `http://localhost:3000`
 
+![Express server running on port 3000](screenshots/server.png)
+
 ### Step 3 — Implement MVC architecture and modular routing
 
 The application is organized into separate modules to maintain separation of concerns.
@@ -67,6 +69,8 @@ The request flow is: client → application → router → validation middleware
 
 There is no frontend or separate view layer because the application is a REST API.
 
+![MVC folder structure and modular routing](screenshots/mvc.png)
+
 ### Step 4 — Implement profile management
 
 Each profile contains the following fields:
@@ -87,6 +91,8 @@ The model supports creating, retrieving, updating and deleting profiles. Data is
 The custom middleware validates required fields, email format, positive integer IDs and the optional skills array. It also removes unnecessary whitespace from text fields.
 
 The request logger records HTTP methods and URLs. The centralized error handler returns JSON responses for invalid requests, nonexistent resources, unknown routes and unexpected server errors.
+
+![Validation and error-handling middleware](screenshots/middleware.png)
 
 ## 3. API Endpoint Documentation
 
