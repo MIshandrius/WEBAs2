@@ -157,7 +157,7 @@ The following test cases cover the main CRUD operations and invalid requests. Ea
 **Expected status:** 201 Created  
 **Expected result:** A new profile is returned with an automatically generated ID.
 
-![POST create profile — 201 Created](screenshots/06-post-create.png)
+![POST create profile — 201 Created](screenshots/POST_method.png)
 
 ### Test 2 — Retrieve all profiles (GET)
 
@@ -165,7 +165,7 @@ The following test cases cover the main CRUD operations and invalid requests. Ea
 **Expected status:** 200 OK  
 **Expected result:** An array containing the created profile is returned.
 
-![GET retrieve all profiles — 200 OK](screenshots/07-get-all.png)
+![GET retrieve all profiles — 200 OK](screenshots/GET_method.png)
 
 ### Test 3 — Retrieve a profile by ID (GET)
 
@@ -173,7 +173,7 @@ The following test cases cover the main CRUD operations and invalid requests. Ea
 **Expected status:** 200 OK  
 **Expected result:** The profile with ID 1 is returned.
 
-![GET retrieve profile by ID — 200 OK](screenshots/08-get-by-id.png)
+![GET retrieve profile by ID — 200 OK](screenshots/GET_byID_method.png)
 
 ### Test 4 — Update a profile (PUT)
 
@@ -183,7 +183,7 @@ The following test cases cover the main CRUD operations and invalid requests. Ea
 
 For example, resend the complete JSON body with a different professional title or skills list.
 
-![PUT update profile — 200 OK](screenshots/09-put-update.png)
+![PUT update profile — 200 OK](screenshots/PUT_byID_method.png)
 
 ### Test 5 — Validate required fields (POST)
 
@@ -191,7 +191,7 @@ For example, resend the complete JSON body with a different professional title o
 **Expected status:** 400 Bad Request  
 **Expected result:** A request with a missing required field, such as `name`, is rejected with a clear JSON error message.
 
-![POST missing required field — 400 Bad Request](screenshots/10-missing-field.png)
+![POST missing required field — 400 Bad Request](screenshots/POST_validateField_method.png)
 
 ### Test 6 — Validate an invalid email (POST)
 
@@ -199,7 +199,7 @@ For example, resend the complete JSON body with a different professional title o
 **Expected status:** 400 Bad Request  
 **Expected result:** A request with an incorrectly formatted email is rejected.
 
-![POST invalid email — 400 Bad Request](screenshots/11-invalid-email.png)
+![POST invalid email — 400 Bad Request](screenshots/POST_validateField_method.png)
 
 ### Test 7 — Validate an invalid ID (GET)
 
@@ -207,7 +207,7 @@ For example, resend the complete JSON body with a different professional title o
 **Expected status:** 400 Bad Request  
 **Expected result:** The request is rejected because the ID is not a positive integer.
 
-![GET invalid ID — 400 Bad Request](screenshots/12-invalid-id.png)
+![GET invalid ID — 400 Bad Request](screenshots/GET_byIDnotValid_method.png)
 
 ### Test 8 — Retrieve a nonexistent profile (GET)
 
@@ -215,7 +215,7 @@ For example, resend the complete JSON body with a different professional title o
 **Expected status:** 404 Not Found  
 **Expected result:** The API returns a JSON error indicating that the profile was not found.
 
-![GET nonexistent profile — 404 Not Found](screenshots/13-not-found.png)
+![GET nonexistent profile — 404 Not Found](screenshots/GET_byIDnotFound_method.png)
 
 ### Test 9 — Request an unknown route (GET)
 
@@ -223,7 +223,7 @@ For example, resend the complete JSON body with a different professional title o
 **Expected status:** 404 Not Found  
 **Expected result:** The centralized error handler returns a route-not-found error.
 
-![GET unknown route — 404 Not Found](screenshots/14-unknown-route.png)
+![GET unknown route — 404 Not Found](screenshots/NonExistentRoute_method.png)
 
 ### Test 10 — Delete a profile (DELETE)
 
@@ -231,7 +231,7 @@ For example, resend the complete JSON body with a different professional title o
 **Expected status:** 200 OK  
 **Expected result:** A success message and the deleted profile are returned.
 
-![DELETE profile — 200 OK](screenshots/15-delete.png)
+![DELETE profile — 200 OK](screenshots/DELETE_byID_method.png)
 
 ### Test 11 — Verify deletion (GET)
 
@@ -239,7 +239,7 @@ For example, resend the complete JSON body with a different professional title o
 **Expected status:** 404 Not Found  
 **Expected result:** The deleted profile can no longer be retrieved.
 
-![GET deleted profile — 404 Not Found](screenshots/16-verify-deletion.png)
+![GET deleted profile — 404 Not Found](screenshots/GET_verifyDelete_method.png)
 
 ### Test 12 — Handle malformed JSON (POST)
 
@@ -247,7 +247,7 @@ For example, resend the complete JSON body with a different professional title o
 **Expected status:** 400 Bad Request  
 **Expected result:** An incomplete JSON body is rejected with an invalid-JSON error.
 
-![POST malformed JSON — 400 Bad Request](screenshots/17-malformed-json.png)
+![POST malformed JSON — 400 Bad Request](screenshots/POST_notJSON_method.png)
 
 The 500 error handler also supplies a generic JSON response if an unexpected exception occurs. This behavior can be checked separately using a controlled, temporary fault during development; the fault should not remain in the submitted application.
 
