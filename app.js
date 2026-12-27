@@ -1,5 +1,5 @@
 const express = require('express');
-const profileRoutes = require('./routes/profileRoutes');
+const profileRoutes = require('./router/profRoute');
 const { errorHandler, notFound } = require('./middleware/errorHandler');
 
 const app = express();

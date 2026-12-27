@@ -1,6 +1,6 @@
 const express = require('express');
-const controller = require('../controllers/profileController');
-const { validateProfile, validateId } = require('../middleware/validateProfile');
+const controller = require('../controller/profController');
+const { validateProfile, validateId } = require('../middleware/profValidate');
 
 const router = express.Router();
 
